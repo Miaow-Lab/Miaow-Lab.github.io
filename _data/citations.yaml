@@ -238,8 +238,7 @@
   plugin: sources.py
   file: sources.yaml
 - id: arXiv:2611.14604
-  title: 'KernelMosaic: An Open Dataset and Agentic Framework for CUDA Kernel
-    Generation'
+  title: 'KernelMosaic: An Open Dataset and Agentic Framework for CUDA Kernel Generation'
   authors:
   - Ningyuan Xi
   - Yuhang Lai
