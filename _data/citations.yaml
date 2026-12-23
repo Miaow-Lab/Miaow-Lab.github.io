@@ -190,10 +190,66 @@
   publisher: arXiv
   date: '2026-10-07'
   link: https://arxiv.org/abs/2610.09665
+  coauthors:
+  - Tianle Wang
+  - Jiayu Liu
   buttons:
   - type: source
     text: Code
     link: https://github.com/Miaow-Lab/SAPD
   image: images/publication/SAPD.svg
+  plugin: sources.py
+  file: sources.yaml
+- id: arXiv:2610.12879
+  title: One-Step Text Generation by Seq-Drifting
+  authors:
+  - Jiayu Liu
+  - Ruizhi Zhao
+  - Tianyun Ji
+  - Yee Whye Teh
+  - Zhenya Huang
+  - Ning Miao
+  publisher: ICLR 2027
+  date: '2026-10-09'
+  link: https://arxiv.org/abs/2610.12879
+  buttons:
+  - type: source
+    text: Code
+    link: https://github.com/jyliu-ai/Seq-Drifting
+  image: images/publication/Seq-Drifting.png
+  plugin: sources.py
+  file: sources.yaml
+- id: arXiv:2610.29443
+  title: 'DynaWeave: Learning to Adapt through Dynamic Scenario Synthesis'
+  authors:
+  - Xuan Yang
+  - Chunxiao Liu
+  - Hongsheng Xin
+  - Hao Xu
+  - Ning Miao
+  publisher: arXiv
+  date: '2026-10-21'
+  link: https://arxiv.org/abs/2610.29443
+  buttons:
+  - type: source
+    text: Code
+    link: https://github.com/Miaow-Lab/DynaWeave
+  image: images/publication/DynaWeave.png
+  plugin: sources.py
+  file: sources.yaml
+- id: arXiv:2611.14604
+  title: 'KernelMosaic: An Open Dataset and Agentic Framework for CUDA Kernel
+    Generation'
+  authors:
+  - Ningyuan Xi
+  - Yuhang Lai
+  - Ning Miao
+  publisher: arXiv
+  date: '2026-11-10'
+  link: https://arxiv.org/abs/2611.14604
+  coauthors:
+  - Ningyuan Xi
+  - Yuhang Lai
+  image: images/publication/KernelMosaic.svg
   plugin: sources.py
   file: sources.yaml
